@@ -74,16 +74,27 @@ Mantengo solo esta tabla del curso, con sus 8 filas (las 5 de la plantilla más 
 
 Escala de 1 a 5, donde 5 es lo más favorable para mí: eficiente, independiente, con control y mantenible. Entiendo por eficiente lo que resuelve bien sin pérdida innecesaria de tiempo, dinero ni retrabajo buscando la solución. La columna «Mi calificación» de esta tabla es la de hoy; en Vercel v0, el paso de 3 a 5 es el futuro condicionado que explica la sección 2. En «Costo», 5 significa más económico; en «Dependencia de Plataforma», 5 significa menor dependencia y, por tanto, mayor independencia.
 
-| Herramienta | UI/UX | Costo | Velocidad | Dependencia de Plataforma | Control | Mantenibilidad | Calidad del Código | Reutilización | Mi calificación | Notas / Justificación |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Vercel v0 | 5 | 3 | 5 | 2 | 2 | 1 | 5 | 1 | **3 → 5** | Hoy, 3 y papel puntual: para diseño en React desde prompt o captura, exportando el código a GitHub; mi backend Flask queda fuera. Nunca lo he usado todavía, así que está evaluado documentalmente, no por uso real; las subpuntuaciones de esta fila vienen de la plantilla del curso y de la revisión documental, no de una medición propia. El 5 futuro es un posible diseño de alta calidad y supone integración real por API de un modelo frontera de Anthropic u OpenAI y una prueba propia que demuestre la alta calidad y rapidez; hasta entonces no es uso fijo prometido. No confundir con Vercel hosting. |
-| Replit | 4 | 1 | 4 | 1 | 1 | 3 | 5 | 1 | **2** | Todo en el navegador, pero caro y con mucha dependencia para mi flujo serio de GitHub + Flask. Solo ejercicios puntuales. |
-| Lovable | 5 | 3 | 4 | ? | 3 | 3 | 4 | 1 | **2** | Prototipo vistoso en minutos; no lo usaría como base mantenible de GrowData o Block Ethos. La dependencia no venía puntuada en la plantilla original y queda marcada con «?». |
-| Windsurf | 3 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | **3** | Muy capaz y favorito del material de 2025, pero duplica capacidad innecesariamente; otra suscripción no se justifica hoy. |
-| Cursor | 2 | 4 | 3 | 5 | 4 | 5 | 4 | 5 | **3** | Gran editor con IA sobre el repositorio; su UI/UX baja porque no genera pantallas, trabaja sobre mi código. Solo si sustituye a otra suscripción, no sumado. |
-| **Claude Code (mi herramienta A)** | 3 | 3 | 4 | 4 | 5 | 5 | 5 | 5 | **5** | Agente de código acondicionado al repositorio/proyecto y mi uso principal para construir código de calidad en GitHub sobre repositorios reales React + Flask; guarda el contexto del proyecto y lanza agentes puntuales, pero no es mi agente personal. Evidencia de uso real: uso principal de código en GrowData, en producción en Render, y en Block Ethos, demo en PythonAnywhere porque permite uso y albergue en despliegue por un mes sin guardar ni comprobar tarjetas de pago. |
-| **OpenCode + FreeLLMAPI (mi herramienta B)** | 3 | 5 | 3 | 5 | 5 | 4 | 3 | 5 | **4** | Respaldo abierto y económico, con cambio de modelos; verificado funcionando en mis dispositivos PC, laptop y celular. La calidad depende del modelo elegido: plan B, no principal. |
-| **Copilot + Codespaces (mi herramienta C)** | 4 | 3 | 4 | 3 | 4 | 5 | 4 | 5 | **4** | Entorno nativo de GitHub, listo para trabajar, con Copilot como apoyo auxiliar para comprobaciones y verificaciones dentro de Codespaces, sin pagar ningún otro editor encima. No es la IA principal con la que trabajo en el Codespace: cuando hace falta revisar el entorno, Dirsi/Muse puede integrarse al trabajo revisando el Codespace que comparto en el navegador, mientras el código y las decisiones quedan en GitHub. |
+| Herramienta | UI/UX | Costo | Velocidad | Dependencia de Plataforma | Control | Mantenibilidad | Calidad del Código | Reutilización | Mi calificación |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Vercel v0 | 5 | 3 | 5 | 2 | 2 | 1 | 5 | 1 | **3 → 5** |
+| Replit | 4 | 1 | 4 | 1 | 1 | 3 | 5 | 1 | **2** |
+| Lovable | 5 | 3 | 4 | ? | 3 | 3 | 4 | 1 | **2** |
+| Windsurf | 3 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | **3** |
+| Cursor | 2 | 4 | 3 | 5 | 4 | 5 | 4 | 5 | **3** |
+| **Claude Code (mi herramienta A)** | 3 | 3 | 4 | 4 | 5 | 5 | 5 | 5 | **5** |
+| **OpenCode + FreeLLMAPI (mi herramienta B)** | 3 | 5 | 3 | 5 | 5 | 4 | 3 | 5 | **4** |
+| **Copilot + Codespaces (mi herramienta C)** | 4 | 3 | 4 | 3 | 4 | 5 | 4 | 5 | **4** |
+
+### Notas / Justificación
+
+- **Vercel v0:** Hoy, 3 y papel puntual: para diseño en React desde prompt o captura, exportando el código a GitHub; mi backend Flask queda fuera. Nunca lo he usado todavía, así que está evaluado documentalmente, no por uso real; las subpuntuaciones de esta fila vienen de la plantilla del curso y de la revisión documental, no de una medición propia. El 5 futuro es un posible diseño de alta calidad y supone integración real por API de un modelo frontera de Anthropic u OpenAI y una prueba propia que demuestre la alta calidad y rapidez; hasta entonces no es uso fijo prometido. No confundir con Vercel hosting.
+- **Replit:** Todo en el navegador, pero caro y con mucha dependencia para mi flujo serio de GitHub + Flask. Solo ejercicios puntuales.
+- **Lovable:** Prototipo vistoso en minutos; no lo usaría como base mantenible de GrowData o Block Ethos. La dependencia no venía puntuada en la plantilla original y queda marcada con «?».
+- **Windsurf:** Muy capaz y favorito del material de 2025, pero duplica capacidad innecesariamente; otra suscripción no se justifica hoy.
+- **Cursor:** Gran editor con IA sobre el repositorio; su UI/UX baja porque no genera pantallas, trabaja sobre mi código. Solo si sustituye a otra suscripción, no sumado.
+- **Claude Code (mi herramienta A):** Agente de código acondicionado al repositorio/proyecto y mi uso principal para construir código de calidad en GitHub sobre repositorios reales React + Flask; guarda el contexto del proyecto y lanza agentes puntuales, pero no es mi agente personal. Evidencia de uso real: uso principal de código en GrowData, en producción en Render, y en Block Ethos, demo en PythonAnywhere porque permite uso y albergue en despliegue por un mes sin guardar ni comprobar tarjetas de pago.
+- **OpenCode + FreeLLMAPI (mi herramienta B):** Respaldo abierto y económico, con cambio de modelos; verificado funcionando en mis dispositivos PC, laptop y celular. La calidad depende del modelo elegido: plan B, no principal.
+- **Copilot + Codespaces (mi herramienta C):** Entorno nativo de GitHub, listo para trabajar, con Copilot como apoyo auxiliar para comprobaciones y verificaciones dentro de Codespaces, sin pagar ningún otro editor encima. No es la IA principal con la que trabajo en el Codespace: cuando hace falta revisar el entorno, Dirsi/Muse puede integrarse al trabajo revisando el Codespace que comparto en el navegador, mientras el código y las decisiones quedan en GitHub.
 
 ### Cómo leer esta tabla
 
